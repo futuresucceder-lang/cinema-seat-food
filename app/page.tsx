@@ -302,7 +302,15 @@ function CustomerOrderPage() {
     <main className="seatbite-page">
       <div className="seatbite-shell">
         <div className="seatbite-topline">
-          <img className="seatbite-customer-logo" src="/seatbite-logo.webp.jpg" alt="SeatBite" />
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            aria-label="Refresh food menu"
+            title="Refresh food menu"
+            style={{ display: "inline-flex", alignItems: "center", padding: 0, margin: 0, border: "none", background: "transparent", cursor: "pointer" }}
+          >
+            <img className="seatbite-customer-logo" src="/seatbite-logo.webp.jpg" alt="SeatBite" />
+          </button>
           <div className="seatbite-top-actions">
             <button type="button" className="seatbite-primary-button seatbite-my-orders-button" onClick={() => router.push(`/my-orders?cinema=${encodeURIComponent(cinemaId)}&screen=${encodeURIComponent(screen)}&seat=${encodeURIComponent(seat)}`)} aria-label={"My Order, " + itemCount + " items"}>
               <span aria-hidden="true">🛒</span> My Order <span className="seatbite-cart-badge">{itemCount}</span>

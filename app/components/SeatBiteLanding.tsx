@@ -8,7 +8,22 @@ export default function SeatBiteLanding() {
       <div className="sbl-wrap">
         <header className="sbl-nav">
           <Link href="/" className="sbl-brand" aria-label="SeatBite home"><img src="/seatbite-logo.webp.jpg" alt="SeatBite" className="seatbite-official-logo" /></Link>
-          <span className="sbl-platform-pill">VENUE ORDERING PLATFORM</span>
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 9 }}>
+            <span className="sbl-platform-pill">VENUE ORDERING PLATFORM</span>
+            <Link
+              href="/about"
+              style={{
+                color: "#FF4B0B",
+                fontSize: 12,
+                fontWeight: 700,
+                letterSpacing: "1.1px",
+                textDecoration: "none",
+                textTransform: "uppercase",
+              }}
+            >
+              About Us <span aria-hidden="true">→</span>
+            </Link>
+          </div>
         </header>
 
         <section className="sbl-hero">

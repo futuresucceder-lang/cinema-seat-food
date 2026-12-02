@@ -34,7 +34,7 @@ export default function SeatBiteLanding() {
           <Link href="/food-court-login"><span className="sbl-shortcut-icon">◉</span><span><small>FOOD COURT</small><strong>Food Court Login</strong></span><b>→</b></Link>
           <Link href="/master-login"><span className="sbl-shortcut-icon">◉</span><span><small>MASTER ADMIN</small><strong>Master Admin Login</strong></span><b>→</b></Link>
         </nav>
-        <footer className="sbl-footer">SeatBite <span>Good food. Great movies.</span></footer>
+        <footer className="sbl-footer">SeatBite <span>Good food. Great movies.</span><Link href="/about" className="sbl-about-link" style={{ color: "#FF4B0B", textDecoration: "none", fontWeight: 600, marginLeft: 18 }}>About Us</Link></footer>
       </div>
     </main>
   );

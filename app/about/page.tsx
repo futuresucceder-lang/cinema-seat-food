@@ -8,7 +8,7 @@ export default function AboutUsPage() {
     <main style={{ minHeight: "100vh", background: "#101114", color: "#fff", fontFamily: "var(--font-poppins), Poppins, sans-serif", padding: "32px 20px 56px" }}>
       <div style={{ width: "100%", maxWidth: 980, margin: "0 auto" }}>
         <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, marginBottom: 54 }}>
-          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 380, height: 152, maxWidth: "72vw", padding: 0, boxSizing: "border-box" }}>
+          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 460, height: 184, maxWidth: "82vw", padding: 0, boxSizing: "border-box", transform: "translateY(18px)" }}>
             <SeatBiteLogo alt="SeatBite" style={{ display: "block", width: "100%", height: "100%", objectFit: "contain" }} />
           </Link>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 11, color: "#fff", textDecoration: "none", background: "linear-gradient(110deg,#ff5a20 0%,#e93600 100%)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 999, padding: "11px 17px 11px 19px", fontSize: 13, fontWeight: 800, letterSpacing: ".2px", boxShadow: "0 8px 24px rgba(255,75,11,.25)" }}>

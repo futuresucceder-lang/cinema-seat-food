@@ -31,7 +31,7 @@ export default function SeatBiteLanding() {
               }}
             >
               <span aria-hidden="true" style={{ color: "#FF8A61", fontSize: 13 }}>✦</span>
-              Discover SeatBite
+              About Us
               <span aria-hidden="true" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 21, height: 21, borderRadius: "50%", background: "#FF4B0B", color: "#fff", fontSize: 13 }}>↗</span>
             </Link>
           </div>

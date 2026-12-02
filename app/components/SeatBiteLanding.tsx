@@ -13,15 +13,26 @@ export default function SeatBiteLanding() {
             <Link
               href="/about"
               style={{
-                color: "#FF4B0B",
-                fontSize: 12,
-                fontWeight: 700,
-                letterSpacing: "1.1px",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 10,
+                padding: "8px 15px 8px 17px",
+                borderRadius: 999,
+                color: "#fff",
+                background: "linear-gradient(110deg, rgba(255,75,11,.22), rgba(255,75,11,.08))",
+                border: "1px solid rgba(255,105,55,.55)",
+                boxShadow: "0 0 18px rgba(255,75,11,.16), inset 0 1px 0 rgba(255,255,255,.08)",
+                fontSize: 11,
+                fontWeight: 800,
+                letterSpacing: "1.6px",
                 textDecoration: "none",
                 textTransform: "uppercase",
+                transition: "all .2s ease",
               }}
             >
-              About Us <span aria-hidden="true">→</span>
+              <span aria-hidden="true" style={{ color: "#FF8A61", fontSize: 13 }}>✦</span>
+              About Us
+              <span aria-hidden="true" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 21, height: 21, borderRadius: "50%", background: "#FF4B0B", color: "#fff", fontSize: 13 }}>↗</span>
             </Link>
           </div>
         </header>

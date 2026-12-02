@@ -7,7 +7,7 @@ export default function AboutUsPage() {
     <main style={{ minHeight: "100vh", background: "#101114", color: "#fff", fontFamily: "var(--font-poppins), Poppins, sans-serif", padding: "32px 20px 56px" }}>
       <div style={{ width: "100%", maxWidth: 980, margin: "0 auto" }}>
         <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, marginBottom: 54 }}>
-          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 240, height: 96, maxWidth: "52vw", padding: 11, boxSizing: "border-box", background: "#fff", borderRadius: 16, border: "1px solid rgba(255,255,255,.8)", boxShadow: "0 8px 26px rgba(0,0,0,.22)" }}>
+          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 280, height: 112, maxWidth: "58vw", padding: 12, boxSizing: "border-box", background: "#fff", borderRadius: 16, border: "1px solid rgba(255,255,255,.8)", boxShadow: "0 8px 26px rgba(0,0,0,.22)" }}>
             <img src="/seatbite-logo.webp.jpg" alt="SeatBite" style={{ display: "block", width: "100%", height: "100%", objectFit: "contain" }} />
           </Link>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 11, color: "#fff", textDecoration: "none", background: "linear-gradient(110deg,#ff5a20 0%,#e93600 100%)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 999, padding: "11px 17px 11px 19px", fontSize: 13, fontWeight: 800, letterSpacing: ".2px", boxShadow: "0 8px 24px rgba(255,75,11,.25)" }}>

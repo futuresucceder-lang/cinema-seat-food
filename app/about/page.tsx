@@ -7,7 +7,7 @@ export default function AboutUsPage() {
     <main style={{ minHeight: "100vh", background: "#101114", color: "#fff", fontFamily: "var(--font-poppins), Poppins, sans-serif", padding: "32px 20px 56px" }}>
       <div style={{ width: "100%", maxWidth: 980, margin: "0 auto" }}>
         <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, marginBottom: 54 }}>
-          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 190, height: 76, maxWidth: "45vw", padding: 9, boxSizing: "border-box", background: "#fff", borderRadius: 16, border: "1px solid rgba(255,255,255,.8)", boxShadow: "0 8px 26px rgba(0,0,0,.22)" }}>
+          <Link href="/" aria-label="SeatBite home" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 240, height: 96, maxWidth: "52vw", padding: 11, boxSizing: "border-box", background: "#fff", borderRadius: 16, border: "1px solid rgba(255,255,255,.8)", boxShadow: "0 8px 26px rgba(0,0,0,.22)" }}>
             <img src="/seatbite-logo.webp.jpg" alt="SeatBite" style={{ display: "block", width: "100%", height: "100%", objectFit: "contain" }} />
           </Link>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 11, color: "#fff", textDecoration: "none", background: "linear-gradient(110deg,#ff5a20 0%,#e93600 100%)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 999, padding: "11px 17px 11px 19px", fontSize: 13, fontWeight: 800, letterSpacing: ".2px", boxShadow: "0 8px 24px rgba(255,75,11,.25)" }}>
@@ -18,7 +18,7 @@ export default function AboutUsPage() {
         <section style={{ border: "1px solid rgba(255,255,255,.1)", borderRadius: 26, padding: "clamp(28px, 6vw, 64px)", background: "linear-gradient(145deg, #202126 0%, #15161a 75%)", boxShadow: "0 24px 70px rgba(0,0,0,.22)" }}>
           <p style={{ color: "#FF4B0B", letterSpacing: "3px", fontSize: 12, fontWeight: 700, margin: "0 0 14px" }}>GET TO KNOW US</p>
           <h1 style={{ fontSize: "clamp(38px, 7vw, 68px)", lineHeight: 1.08, letterSpacing: "-2px", margin: "0 0 22px", fontWeight: 800 }}>
-            About <span style={{ color: "#FF4B0B" }}>SeatBite</span>
+            <span style={{ color: "#fff" }}>About</span> <span style={{ color: "#FF4B0B" }}>SeatBite</span>
           </h1>
           <p style={{ color: "#e5e5e7", fontSize: "clamp(16px, 2vw, 19px)", lineHeight: 1.85, maxWidth: 760, margin: 0 }}>
             SeatBite is a digital food-ordering platform designed to make the cinema food experience more convenient.
